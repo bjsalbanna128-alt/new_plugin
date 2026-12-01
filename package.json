@@ -4,6 +4,10 @@
   "private": true,
   "description": "Traveler-facing travel flow (plan, price check, proposal, roadbook, share) as a DSH web panel",
   "type": "module",
+  "scripts": {
+    "build": "node build-workbench.cjs",
+    "verify": "node build-workbench.cjs --check"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -14,6 +18,8 @@
   "files": [
     "index.js",
     "client.js",
+    "build-workbench.cjs",
+    "src",
     "cordis.patch.yml",
     "locale/*.json",
     "docs",

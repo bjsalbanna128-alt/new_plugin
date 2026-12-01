@@ -1,0 +1,24 @@
+html[data-tc-travel] [class*="_scrollArea"]:has(.zy-host-travel-nav) > [class*="_panelList"],
+html[data-tc-travel] [class*="_root"]:has(> [class*="_scrollRegion"] .zy-host-travel-nav) > [class*="_newSessionRow"]{display:none}
+html[data-tc-travel] [class*="_root"]:has(> [class*="_scrollRegion"] .zy-host-travel-nav){background:#f7f4ee}
+.zy-host-travel-nav,.zy-host-travel-account{font:14px/1.4 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#1c1917}
+.zy-host-travel-nav{padding:8px 8px 12px}
+.zy-host-travel-nav .zy-nav-group + .zy-nav-group{margin-top:14px}
+.zy-host-travel-nav .zy-group-label{color:#807468;font-size:12px;margin:0 0 5px 10px}
+.zy-host-travel-nav .zy-nav-link,.zy-host-travel-account{box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;text-align:left;min-height:40px;padding:5px 8px;border:1px solid transparent;border-radius:11px;background:transparent;cursor:pointer}
+.zy-host-travel-nav .zy-nav-link{font-family:inherit;font-size:14px;font-weight:600;color:inherit}
+.zy-host-travel-nav .zy-nav-link:hover,.zy-host-travel-nav .zy-nav-link[aria-current=page]{color:#8e6524;background:#f8f0e3;border-color:#e4d1b1}
+.zy-host-travel-nav .zy-nav-link[aria-current=page]{box-shadow:inset 3px 0 0 #b88635}
+.zy-host-travel-nav .zy-nav-link:focus-visible,.zy-host-travel-account:focus-visible{outline:2px solid #b88635;outline-offset:2px}
+.zy-host-travel-nav .zy-nav-icon,.zy-host-travel-account .zy-account-avatar{display:grid;place-items:center;width:27px;height:27px;flex:none;border:1px solid #e4d1b1;border-radius:8px;background:#f8f0e3;color:#8e6524}
+.zy-host-travel-nav .zy-nav-link[aria-current=page] .zy-nav-icon,.zy-host-travel-account .zy-account-avatar{background:#edd9b5}
+.zy-host-travel-nav .zy-nav-icon svg{width:16px;height:16px}
+.zy-host-travel-account{margin-bottom:5px;padding:8px;border-color:#e6dfd3;background:#fff8}
+.zy-host-travel-account:hover{background:#f8f0e3}
+.zy-host-travel-account .zy-account-label{min-width:0;display:grid}
+.zy-host-travel-account .zy-account-label strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.zy-host-travel-account .zy-account-label small{color:#807468}
+.zy-host-travel-nav[data-wide=false]{padding:3px 1px}
+.zy-host-travel-nav[data-wide=false] .zy-nav-group + .zy-nav-group{margin-top:4px}
+.zy-host-travel-nav[data-wide=false] .zy-nav-link,.zy-host-travel-account[data-wide=false]{justify-content:center;padding:3px;min-height:31px}
+.zy-host-travel-nav[data-wide=false] .zy-nav-link[aria-current=page]{box-shadow:none}
